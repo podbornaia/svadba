@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ekaterina i Maksim//Svadba//RU
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:svadba-ekaterina-maksim-20270410@invite
+DTSTAMP:20261231T110000Z
+DTSTART:20270410T121000Z
+DTEND:20270410T131000Z
+SUMMARY:Свадьба Екатерины и Максима
+LOCATION:Дом бракосочетания\, Нижний Новгор
+ од\, ул. Малая Покровская\, 9
+DESCRIPTION:Торжественная регистрация брака.
+  Купеческий зал\, начало в 15:10 по московс
+ кому времени.
+GEO:56.316868;43.988613
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Завтра свадьба Екатерины и Макси
+ ма
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
